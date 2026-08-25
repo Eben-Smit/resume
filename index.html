@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eben Smit — Resume</title>
+<meta name="description" content="Eben Smit — programme leader with 30+ years in consulting, transformation and complex programme delivery.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="identity">
+      <h1 id="name">Eben Smit</h1>
+      <p id="tagline" class="tagline"></p>
+      <p id="location" class="location"></p>
+    </div>
+    <div class="header-actions">
+      <a id="email-link" class="btn btn-ghost" href="#">Email</a>
+      <a id="pdf-link" class="btn btn-primary" href="#" download>Download PDF</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="stats" class="stats" aria-label="Key figures"></section>
+
+  <section class="section" id="profile-section">
+    <h2>Profile</h2>
+    <p id="profile-short"></p>
+    <div id="profile-full" class="expandable-content" hidden></div>
+    <button id="profile-toggle" class="link-btn" aria-expanded="false">Read full profile ↓</button>
+  </section>
+
+  <section class="section" id="skills-section">
+    <h2>Key Skills</h2>
+    <div id="skills-grid" class="skills-grid"></div>
+  </section>
+
+  <section class="section" id="programmes-section">
+    <h2>Selected Programmes &amp; Results</h2>
+    <p class="section-intro">A sample of the larger, higher-value engagements — click any card for the full picture.</p>
+    <div id="programmes-grid" class="programmes-grid"></div>
+  </section>
+
+  <section class="section" id="career-section">
+    <h2>Career Timeline</h2>
+    <div id="career-timeline" class="timeline"></div>
+  </section>
+
+  <section class="section" id="functional-section">
+    <h2>Functional Experience</h2>
+    <div id="functional-tags" class="tag-cloud"></div>
+  </section>
+
+  <section class="section" id="education-section">
+    <h2>Education &amp; Certifications</h2>
+    <ul id="education-list" class="plain-list"></ul>
+    <ul id="cert-list" class="plain-list"></ul>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Eben Smit — <span id="footer-location"></span></p>
+  </div>
+</footer>
+
+<script src="js/render.js"></script>
+</body>
+</html>
